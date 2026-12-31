@@ -1,4 +1,4 @@
-local Library = loadstring(game:HttpGet(""))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Utkaky/GlassUiRework/refs/heads/main/src/Main.luau"))()
 
 local Window = Library:CreateWindow({
 	Title = "Glass",
